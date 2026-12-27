@@ -1,0 +1,30 @@
+@TareasAPI_HostAddress = http://localhost:5047
+
+POST {{TareasAPI_HostAddress}}/api/tareas
+Content-Type: application/json
+{
+  "titulo": "Hacer la compra",
+  "descripcion": "Tengo que hacer la compra porque manana viene visita",
+  "prioridad": "Media",
+  "fechaLimite": "2026-01-01"
+
+}
+
+###
+
+GET {{TareasAPI_HostAddress}}/api/tareas/1
+
+###
+
+DELETE {{TareasAPI_HostAddress}}/api/tareas/1
+
+###
+
+PUT {{TareasAPI_HostAddress}}/api/tareas/1
+Content-Type: application/json
+{
+  "titulo": "Estudiar para el examen",
+  "descripcion": "Tengo que estudiar para el examen de matemáticas",
+  "prioridad": "Alta",
+  "fechaLimite": "2026-01-01"
+}
